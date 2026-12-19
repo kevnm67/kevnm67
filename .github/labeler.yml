@@ -2,18 +2,19 @@
 ci-cd:
   - changed-files:
       - any-glob-to-any-file:
-          - fastlane/*
+          - fastlane/**
           - Dangerfile
           - Gemfile
-          - .circleci/*
+          - .circleci/**
           - .ruby-version
           - .swift-version
           - Makefile
-          - .github/*
+          - .pre-commit-config.yaml
+          - .github/**
 tests:
   - changed-files:
       - any-glob-to-any-file:
-          - Tests/*
+          - Tests/**
 dependencies:
   - changed-files:
       - any-glob-to-any-file:
@@ -25,10 +26,10 @@ documentation:
   - changed-files:
       - any-glob-to-any-file:
           - README.md
-          - doc/*
-          - Documentation/*
+          - doc/**
+          - Documentation/**
           - CHANGELOG.md
 framework:
   - changed-files:
       - any-glob-to-any-file:
-          - Sources/*
+          - Sources/**
