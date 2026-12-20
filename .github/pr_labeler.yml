@@ -2,5 +2,6 @@
 enhancement: ['feature/*', 'feat/*']
 fix: ['fix/*', 'hotfix/*', 'bug/*', 'bugfix/*']
 chore: chore/*
+ci-cd: ci/*
 dependencies: ['dependabot/*']
 documentation: ['doc/*', 'documentation/*']
